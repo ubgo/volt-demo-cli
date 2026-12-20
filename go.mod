@@ -4,7 +4,7 @@ go 1.26.4
 
 require (
 	github.com/spf13/cobra v1.10.2
-	github.com/ubgo/voltkit/skillcmd v0.2.0
+	github.com/ubgo/voltkit/skillcmd v0.2.2
 )
 
 require (
